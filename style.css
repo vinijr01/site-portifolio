@@ -1,0 +1,136 @@
+/* ====== PALETA  ======
+   Primary: #096b66 (teal escuro)
+   Accent:  #1db7a9 (verde-água)
+   Neutral: #f7f7f7 (off-white)
+   Dark:    #0b2d33
+   ====== */
+
+:root{
+  --primary: #096b66;
+  --accent: #1db7a9;
+  --neutral: #f7f7f7;
+  --dark: #0b2d33;
+}
+
+body {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  background: white;
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, rgba(15,55,56,0.95), rgba(13,78,73,0.85));
+  color: #fff;
+  padding: 80px 0;
+}
+
+.hero-section .lead {
+  color: rgba(255,255,255,0.9);
+}
+
+.navbar-brand {
+  color: var(--dark);
+  font-size: 1.25rem;
+}
+
+.navbar .nav-link {
+  color: var(--dark);
+}
+
+.navbar .nav-link:hover {
+  color: var(--primary);
+}
+
+.main-content {
+  padding: 40px 0 80px;
+  background: var(--neutral);
+}
+
+
+.portrait-placeholder {
+  width: 220px;
+  height: 220px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fff, #f1f1f1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  border: 2px dashed #e1e1e1;
+}
+
+.card-placeholder {
+  height: 160px;
+  background: linear-gradient(180deg,#efefef,#ddd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-weight: 600;
+}
+
+.skill-list li {
+  margin-bottom: 6px;
+}
+
+
+.timeline {
+  border-left: 3px solid rgba(9,107,102,0.12);
+  padding-left: 20px;
+}
+.timeline-item {
+  position: relative;
+  padding: 10px 20px 20px 20px;
+  margin-bottom: 18px;
+}
+.timeline-item::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: var(--accent);
+  border-radius: 50%;
+  position: absolute;
+  left: -30px;
+  top: 18px;
+}
+.timeline-date {
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+
+.contact-form .form-control {
+  border-radius: 6px;
+}
+.contact-form button {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+.contact-form button:hover {
+  background: var(--dark);
+  border-color: var(--dark);
+}
+
+
+.footer {
+  background: var(--dark);
+  color: #fff;
+}
+
+
+.card.h-100 { display:flex; flex-direction:column; }
+
+
+@media (max-width: 767px) {
+  .hero-section { padding: 40px 0; }
+  .portrait-placeholder { width: 160px; height:160px; }
+
+  .portrait-placeholder {
+    width: 160px;
+    height: 160px;
+    display: none;
+  }
+}
